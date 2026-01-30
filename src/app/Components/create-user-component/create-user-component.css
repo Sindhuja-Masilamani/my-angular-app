@@ -1,0 +1,20 @@
+.form-group {
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: column;
+}
+
+input, select {
+  padding: 6px;
+  font-size: 14px;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+}
+
+button {
+  padding: 8px 16px;
+  margin-top: 10px;
+}
